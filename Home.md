@@ -1,6 +1,6 @@
 # Event Scheduler
 
-### Informations about project
+### Informations about application
 
 Event Scheduler is an application that will be used to organize concerts and other events of the association Mladi za Marof from Novi Marof.
 
