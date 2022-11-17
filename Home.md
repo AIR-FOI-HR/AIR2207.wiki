@@ -64,12 +64,14 @@ All information about the method of project implementation, documentation and te
 
 [Confluence TS](https://air2207.atlassian.net/wiki/spaces/AIR2207TS/overview?homepageId=164046)
 
+[Jira](https://air2207.atlassian.net/jira/software/projects/AIR2207/boards/1)
+
 ***
 
 
 ***
 # Used technologies and equipment
-Android Studio, Kotlin, SQL, Figma, 
+Android Studio, Kotlin, SQL, Figma, Jira, Confluence
 
 
 ***
