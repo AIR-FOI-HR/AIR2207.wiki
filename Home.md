@@ -39,13 +39,41 @@ Finally, the price list of drinks and the calendar of events will also be availa
 
 ## User requriements
 
+The event scheduler app requires several user requriements, which are as follows:
+* Being able to register and log in
+* Being able to have different users
+* Being able to add artists and their information
+* Being able to add information about venue and equipment
+* Show a calendar of events
+* Be able to search on certain pages 
+* Be able to show news and upcoming events
+* Be able to create different events and different types of events 
+* Admin should be able to approve newly created artists and events 
+* Admin should be able to deactivate users if they start behaving inappropriately 
+* Admin should be able to add moderators
+* We want out users to be able to receive notifications
+
+More detailed info about User requriements can be found in User requriements document in team Confluence DS space.
+
+
+***
+# Project info
+All information about the method of project implementation, documentation and team organization of work can be found in Confluence and Jira team space on following links: 
+
+[Confluence DS](https://air2207.atlassian.net/wiki/spaces/AIR2207DS/overview?homepageId=164046)
+
+[Confluence TS](https://air2207.atlassian.net/wiki/spaces/AIR2207TS/overview?homepageId=164046)
+
+***
 
 
 ***
 # Used technologies and equipment
-
+Android Studio, Kotlin, SQL, Figma, 
 
 
 ***
 
 
+
+***
