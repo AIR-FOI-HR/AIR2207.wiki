@@ -57,6 +57,31 @@ More detailed info about User requriements can be found in User requriements doc
 
 
 ***
+## Non-functional requirements
+
+Performance
+
+* The application must work without exception.
+* Fast processing of user data.
+
+
+Reliability
+
+* Only registered users have permission to create artist profile.
+* Artist can join to events if they want to.
+
+Design
+
+* User-friendly design - simple design and easy navigation in the application.
+* Clearly implemented system features - the implemented functionality behind a certain button should be intuitive.
+
+Security
+
+* Security of personal data.
+* Checking each band and evenet when adding it or before publishing, so as not to violate the regulations.
+
+
+***
 # Project info
 All information about the method of project implementation, documentation and team organization of work can be found in Confluence and Jira team space on following links: 
 
