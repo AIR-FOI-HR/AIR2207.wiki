@@ -29,9 +29,7 @@ Finally, the price list of drinks and the calendar of events will also be availa
 
 
 ## App users
-* Admin - main role in the application. The admin role has the authority to assign and remove moderator role. Admin can add and edit the venue, do almost everything as the moderator and see everything in the app.
-
-* Moderator - moderator is the role that can create events, approve bands and edit news. Also moderator can add and edit equipment and venue information. Moderator role can be only assigned and removed by admin role.
+* Admin - main role in the application. Admin can add and edit the venue and do almost everything in the app.
 
 * Registered users - every user who creates his own user profile gets the role of a registered user.
 
@@ -47,11 +45,9 @@ The event scheduler app requires several user requriements, which are as follows
 * Show a calendar of events
 * Be able to search on certain pages 
 * Be able to show news and upcoming events
-* Be able to create different events and different types of events 
+* Be able to create different events
 * Admin should be able to approve newly created artists and events 
-* Admin should be able to deactivate users if they start behaving inappropriately 
-* Admin should be able to add moderators
-* We want out users to be able to receive notifications
+* We want out users to be able to receive notifications [Nice to have]
 
 More detailed info about User requriements can be found in User requriements document in team Confluence DS space.
 
