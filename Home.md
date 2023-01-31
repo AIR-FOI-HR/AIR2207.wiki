@@ -92,7 +92,7 @@ All information about the method of project implementation, documentation and te
 
 ***
 # Used technologies and equipment
-Android Studio, Kotlin, SQL, Figma, Jira, Confluence
+Android Studio, Kotlin, Firebase, Figma, Jira, Confluence
 
 
 ***
