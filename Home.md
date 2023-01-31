@@ -42,7 +42,7 @@ The event scheduler app requires several user requriements, which are as follows
 * Being able to have different users
 * Being able to add artists and their information
 * Being able to add information about venue and equipment
-* Show a calendar of events
+* Show a calendar of events and make it modular so at least 2 different calendar views are implemented
 * Be able to search on certain pages 
 * Be able to show news and upcoming events
 * Be able to create different events
